@@ -1,12 +1,12 @@
-#### [Getting started](getting-started/Introduction.md)
-- [Setting up a study](getting-started/Setup-study.md)
-- [Create a form](getting-started/Create-form.md)
-- [Preview a form](getting-started/Preview-form.md)
-- [Administer a form](getting-started/Administer-form.md)
+#### [[Getting started|getting-started/Introduction.md]]
+- [[Setting up a study|getting-started/Setup-study.md]]
+- [[Create a form|getting-started/Create-form.md]]
+- [[Preview a form|getting-started/Preview-form.md]]
+- [[Administer a form|getting-started/Administer-form.md]]
 
-#### [Form Builder](form-builder/Introduction.md)
-- [Adding questions](form-builder/Adding-questions.md)
-- [Question parameters](form-builder/Question-parameters.md)
-- [Question types](form-builder/Question-types.md)
-- [Skips](form-builder/Skips.md)
-- [Repeating sections](form-builder/Repeated-sections.md)
+#### [[Form Builder|form-builder/Introduction.md]]
+- [[Adding questions|form-builder/Adding-questions.md]]
+- [[Question parameters|form-builder/Question-parameters.md]]
+- [[Question types|form-builder/Question-types.md]]
+- [[Skips|form-builder/Skips.md]]
+- [[Repeating sections|form-builder/Repeated-sections.md]]
