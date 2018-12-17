@@ -30,4 +30,4 @@
 - [[Introduction | sync/Introduction.md]]
 - [[Admin | sync/Admin.md]]
 
-##### [[Glossary | Glossary.md]]
+##### [[Glossary | Glossary]]
