@@ -1,6 +1,6 @@
 #### [[Home | Home]]
 #### Getting started
-- [[Introduction | getting-started/Introduction]]
+- [[Introduction | /getting-started/Introduction]]
 - [[Setting up a study | getting-started/Setup-study]]
 - [[Create a form | getting-started/Create-form.md]]
 - [[Preview a form | getting-started/Preview-form.md]]
