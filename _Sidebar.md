@@ -1,7 +1,7 @@
-#### [[Home | Home.md]]
+#### [[Home | Home]]
 #### Getting started
-- [[Introduction | getting-started/Introduction.md]]
-- [[Setting up a study | getting-started/Setup-study.md]]
+- [[Introduction | getting-started/Introduction]]
+- [[Setting up a study | getting-started/Setup-study]]
 - [[Create a form | getting-started/Create-form.md]]
 - [[Preview a form | getting-started/Preview-form.md]]
 - [[Administer a form | getting-started/Administer-form.md]]
